@@ -1,7 +1,7 @@
 # Andrew
 ## Economics Undergraduate Student | Data Analytics | Econometrics
 
-I am an Economics undergraduate with an interest in applied economic research, quantitative analysis and data-driven approaches to understanding real-world economic issues.
+I am an Economics undergraduate student with an interest in applied economic research, quantitative analysis and data-driven approaches to understanding real-world economic issues.
 
 My academic and independent work focuses on applying economic theory and analytical methods to areas such as housing markets, urban economics and regional development.
 
